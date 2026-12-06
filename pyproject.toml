@@ -1,0 +1,23 @@
+[project]
+name = "deep-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "deepagents>=0.7.44",
+    "fastmcp",
+    "ipykernel",
+    "langchain-community",
+    "langchain-google-genai",
+    "langchain-groq",
+    "langchain-openai",
+    "langchain-typesafe",
+    "langchain",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "pytest",
+    "python-dotenv",
+    "tavily>=1.1.0",
+    "markdownify>=1.2.4",
+]
